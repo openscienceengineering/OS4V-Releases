@@ -1,6 +1,6 @@
 {
-  "version": "0.3.0",
-  "notes": "Macro volta a rodar: a CNC referenciada nao era reconhecida e toda macro era recusada. Movimento recusado agora reporta o motivo em vez de travar a macro. Salvar e rodar exigem pasta e nome da amostra. Hadamard so aparece nos equipamentos cuja placa de iluminacao o implementa.",
-  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.3.0/OS4V_Setup_0.3.0.exe",
-  "sha256": "107ad90e7436042c78e7a3e7f2745b3c15421d668ec5a309b95ce3b84437380f"
+  "version": "0.4.1",
+  "notes": "A CNC nao aparecia na interface em equipamentos cuja placa e de USB nativo, mesmo com o Windows reconhecendo a porta; agora e encontrada. Em maquinas com o ImajanFEA instalado, a mesma camera podia aparecer duplicada na lista de dispositivos. Instale em cima da versao atual: seus cubos, calibracoes, .nucset e gabaritos de macro nao sao tocados.",
+  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.1/OS4V_Setup_0.4.1.exe",
+  "sha256": "7069c75f27f5487802a5c03e341ac17fc5ec3f4723c40c740b30e1cdd1e767b6"
 }

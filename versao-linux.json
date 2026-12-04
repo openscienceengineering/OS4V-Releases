@@ -1,6 +1,6 @@
 {
-  "version": "0.4.0",
-  "notes": "Primeira versao do OS4V para Linux, em pacote AppImage: um arquivo unico, sem instalador. Marque como executavel e abra. O operador precisa estar no grupo 'dialout', senao nenhuma placa de iluminacao, esteira ou CNC e detectada.",
-  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.0/OS4V-0.4.0-x86_64.AppImage",
-  "sha256": "4e2425e7ded8b5010c8d7d17e7e70aa7b83415d54c04163e8ff10a99b89741bf"
+  "version": "0.4.1",
+  "notes": "A CNC nao aparecia na interface em equipamentos cuja placa e de USB nativo; agora e encontrada. Lembre que o operador precisa estar no grupo 'dialout', senao nenhuma placa de iluminacao, esteira ou CNC e detectada. Guarde o AppImage numa pasta com permissao de escrita: e onde o app se substitui ao atualizar.",
+  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.1/OS4V-0.4.1-x86_64.AppImage",
+  "sha256": "e51597427636839062558bff34a15ed82969017fe039f2eb589294058b551f2b"
 }
