@@ -1,6 +1,6 @@
 {
-  "version": "0.4.4",
-  "notes": "Corrige a atualizacao automatica no Linux. Se aparecer 'a troca do arquivo falhou', feche o OS4V, baixe o OS4V-0.4.4-x86_64.AppImage do site de releases, de permissao de execucao (chmod +x) e abra: e a ultima vez que a troca precisa ser feita a mao. Tambem: a placa de iluminacao e encontrada sozinha (sem as portas ttyS), a CNC le o curso da propria maquina, e cameras em Mono10/12/14/16 aparecem no preview.",
-  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.4/OS4V-0.4.4-x86_64.AppImage",
-  "sha256": "3d4ce170400b1e832b026579c6b7baf8ce2c3b09effe94dc2a80a399f01a305c"
+  "version": "0.4.5",
+  "notes": "A placa master de iluminacao conecta sozinha (nao precisa mais do terminal lendo a ttyACM1) e equipamentos sem esteira voltam a capturar. Se aparecer 'a troca do arquivo falhou', feche o OS4V, baixe o OS4V-0.4.5-x86_64.AppImage do site de releases, de permissao de execucao (chmod +x) e abra: e a ultima vez que a troca precisa ser feita a mao.",
+  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.5/OS4V-0.4.5-x86_64.AppImage",
+  "sha256": "9d62696e515bbf119eba5e22e6a2fbcb01027e5495e6b09f98ccc9536e1ad1c9"
 }

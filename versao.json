@@ -1,6 +1,6 @@
 {
-  "version": "0.4.4",
-  "notes": "A CNC passa a ler o curso da propria maquina ao conectar, e um gabarito de macro com ponto fora desse curso e recusado antes de comecar. Cameras em Mono10/12/14/16 agora aparecem no preview (so a tela muda; captura, cubo, calibracao e NUC continuam com o dado original). Uma falha ao conectar a camera nao exige mais reiniciar o app. Instale em cima da versao atual: seus cubos, calibracoes, .nucset e gabaritos de macro nao sao tocados.",
-  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.4/OS4V_Setup_0.4.4.exe",
-  "sha256": "fa0433ac972e5e932dc03694fa8779ae59deb4af1fee6c87cf5feef9dfb2abc2"
+  "version": "0.4.5",
+  "notes": "Equipamentos sem esteira (plataforma manual) voltam a capturar. A placa master de iluminacao passa a ser reconhecida e conectada sozinha. Trocar de porta depois de uma falha de conexao funciona. Tambem: a CNC le o curso da propria maquina e cameras em Mono10/12/14/16 aparecem no preview. Instale em cima da versao atual: seus cubos, calibracoes, .nucset e gabaritos de macro nao sao tocados.",
+  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.5/OS4V_Setup_0.4.5.exe",
+  "sha256": "55eae2a5a3205919909125c5d34a7efb92fa987446e663127712befbfb3b3985"
 }
