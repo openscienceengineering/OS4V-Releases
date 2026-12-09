@@ -1,6 +1,6 @@
 {
-  "version": "0.4.1",
-  "notes": "A CNC nao aparecia na interface em equipamentos cuja placa e de USB nativo, mesmo com o Windows reconhecendo a porta; agora e encontrada. Em maquinas com o ImajanFEA instalado, a mesma camera podia aparecer duplicada na lista de dispositivos. Instale em cima da versao atual: seus cubos, calibracoes, .nucset e gabaritos de macro nao sao tocados.",
-  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.1/OS4V_Setup_0.4.1.exe",
-  "sha256": "7069c75f27f5487802a5c03e341ac17fc5ec3f4723c40c740b30e1cdd1e767b6"
+  "version": "0.4.2",
+  "notes": "A CNC passa a ler o curso da propria maquina ao conectar, e um gabarito de macro com ponto fora desse curso e recusado antes de comecar. Cameras em Mono10/12/14/16 agora aparecem no preview (so a tela muda; captura, cubo, calibracao e NUC continuam com o dado original). Uma falha ao conectar a camera nao exige mais reiniciar o app. Instale em cima da versao atual: seus cubos, calibracoes, .nucset e gabaritos de macro nao sao tocados.",
+  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.2/OS4V_Setup_0.4.2.exe",
+  "sha256": "0b0336dfdd93e566cad2e553833c1f5425e442feef7c7119b5575d17e4acb823"
 }
