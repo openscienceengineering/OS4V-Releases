@@ -1,6 +1,6 @@
 {
-  "version": "0.4.2",
-  "notes": "A CNC passa a ler o curso da propria maquina ao conectar, e um gabarito de macro com ponto fora desse curso e recusado antes de comecar. Cameras em Mono10/12/14/16 agora aparecem no preview. Uma falha ao conectar a camera nao exige mais reiniciar o app. Lembre que o operador precisa estar no grupo 'dialout'. Guarde o AppImage numa pasta com permissao de escrita: e onde o app se substitui ao atualizar.",
-  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.2/OS4V-0.4.2-x86_64.AppImage",
-  "sha256": "c5975c46b26b80963d0268e6ddd8418fb815ad27dfcc00a093c6043d2be4819f"
+  "version": "0.4.3",
+  "notes": "A placa de iluminacao (e a da esteira) passa a ser encontrada sozinha: as portas internas ttyS do computador nao aparecem mais no seletor. A CNC le o curso da propria maquina, e cameras em Mono10/12/14/16 aparecem no preview. Lembre que o operador precisa estar no grupo 'dialout'. Guarde o AppImage numa pasta com permissao de escrita: e onde o app se substitui ao atualizar.",
+  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.3/OS4V-0.4.3-x86_64.AppImage",
+  "sha256": "26293322362403f15170e177f4a2814a48c0a9567d75ec7a4ceda7e0bf060571"
 }
