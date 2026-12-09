@@ -1,6 +1,6 @@
 {
-  "version": "0.4.3",
+  "version": "0.4.4",
   "notes": "A CNC passa a ler o curso da propria maquina ao conectar, e um gabarito de macro com ponto fora desse curso e recusado antes de comecar. Cameras em Mono10/12/14/16 agora aparecem no preview (so a tela muda; captura, cubo, calibracao e NUC continuam com o dado original). Uma falha ao conectar a camera nao exige mais reiniciar o app. Instale em cima da versao atual: seus cubos, calibracoes, .nucset e gabaritos de macro nao sao tocados.",
-  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.3/OS4V_Setup_0.4.3.exe",
-  "sha256": "8e47bb3ee9c1d0dccb555365dba166e59982857cfb5c5eba0e9cf484b046b105"
+  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.4/OS4V_Setup_0.4.4.exe",
+  "sha256": "fa0433ac972e5e932dc03694fa8779ae59deb4af1fee6c87cf5feef9dfb2abc2"
 }

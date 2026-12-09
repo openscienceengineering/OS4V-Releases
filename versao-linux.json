@@ -1,6 +1,6 @@
 {
-  "version": "0.4.3",
-  "notes": "A placa de iluminacao (e a da esteira) passa a ser encontrada sozinha: as portas internas ttyS do computador nao aparecem mais no seletor. A CNC le o curso da propria maquina, e cameras em Mono10/12/14/16 aparecem no preview. Lembre que o operador precisa estar no grupo 'dialout'. Guarde o AppImage numa pasta com permissao de escrita: e onde o app se substitui ao atualizar.",
-  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.3/OS4V-0.4.3-x86_64.AppImage",
-  "sha256": "26293322362403f15170e177f4a2814a48c0a9567d75ec7a4ceda7e0bf060571"
+  "version": "0.4.4",
+  "notes": "Corrige a atualizacao automatica no Linux. Se aparecer 'a troca do arquivo falhou', feche o OS4V, baixe o OS4V-0.4.4-x86_64.AppImage do site de releases, de permissao de execucao (chmod +x) e abra: e a ultima vez que a troca precisa ser feita a mao. Tambem: a placa de iluminacao e encontrada sozinha (sem as portas ttyS), a CNC le o curso da propria maquina, e cameras em Mono10/12/14/16 aparecem no preview.",
+  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.4/OS4V-0.4.4-x86_64.AppImage",
+  "sha256": "3d4ce170400b1e832b026579c6b7baf8ce2c3b09effe94dc2a80a399f01a305c"
 }
