@@ -1,6 +1,6 @@
 {
-  "version": "0.4.5",
-  "notes": "A placa master de iluminacao conecta sozinha (nao precisa mais do terminal lendo a ttyACM1) e equipamentos sem esteira voltam a capturar. Se aparecer 'a troca do arquivo falhou', feche o OS4V, baixe o OS4V-0.4.5-x86_64.AppImage do site de releases, de permissao de execucao (chmod +x) e abra: e a ultima vez que a troca precisa ser feita a mao.",
-  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.5/OS4V-0.4.5-x86_64.AppImage",
-  "sha256": "9d62696e515bbf119eba5e22e6a2fbcb01027e5495e6b09f98ccc9536e1ad1c9"
+  "version": "0.4.6",
+  "notes": "A camera que para de mandar imagens se recupera sozinha: no preview, o app reinicia a aquisicao e, se preciso, reconecta a camera; no cubo, refaz a banda que nao chegou em vez de abortar. Se aparecer 'a troca do arquivo falhou', feche o OS4V, baixe o OS4V-0.4.6-x86_64.AppImage do site de releases, de permissao de execucao (chmod +x) e abra.",
+  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.6/OS4V-0.4.6-x86_64.AppImage",
+  "sha256": "7101ec7a6ee6c55d24dd540b33276f9428285d1cf07442b98d7b946f515f9bc4"
 }
