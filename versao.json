@@ -1,6 +1,6 @@
 {
-  "version": "0.4.5",
-  "notes": "Equipamentos sem esteira (plataforma manual) voltam a capturar. A placa master de iluminacao passa a ser reconhecida e conectada sozinha. Trocar de porta depois de uma falha de conexao funciona. Tambem: a CNC le o curso da propria maquina e cameras em Mono10/12/14/16 aparecem no preview. Instale em cima da versao atual: seus cubos, calibracoes, .nucset e gabaritos de macro nao sao tocados.",
-  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.5/OS4V_Setup_0.4.5.exe",
-  "sha256": "55eae2a5a3205919909125c5d34a7efb92fa987446e663127712befbfb3b3985"
+  "version": "0.4.6",
+  "notes": "A camera que para de mandar imagens se recupera sozinha: no preview, o app reinicia a aquisicao e, se preciso, reconecta a camera; no cubo, refaz a banda que nao chegou em vez de abortar. Instale em cima da versao atual: seus cubos, calibracoes, .nucset e gabaritos de macro nao sao tocados.",
+  "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.6/OS4V_Setup_0.4.6.exe",
+  "sha256": "a0c8f611d742ea72052e3ace8df73d33dccd750ad502d2d82b50e226c843f9d3"
 }
