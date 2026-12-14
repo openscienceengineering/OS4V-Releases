@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OS4V · Download</title>
+<meta name="description" content="Baixe o OS4V, o programa que controla os equipamentos de imagem hiperespectral da OpenScience.">
+<link rel="icon" type="image/png" href="img/icone.png">
+<style>
+  :root {
+    --tinta: #1e2028;
+    --texto: #3d414c;
+    --suave: #6b7080;
+    --linha: #e4e6ec;
+    --fundo: #f6f7f9;
+    --magenta: #d42bc8;
+    --petroleo: #2aa9bc;
+    --petroleo-escuro: #1d7f8e;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--texto);
+    background: #fff;
+  }
+  a { color: var(--petroleo-escuro); }
+  .faixa {
+    height: 6px;
+    background: linear-gradient(90deg, var(--magenta), var(--petroleo));
+  }
+  .conteudo { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+  header { padding: 48px 0 8px; text-align: center; }
+  header img { width: 280px; max-width: 80%; height: auto; }
+  .chamada {
+    font-size: 20px;
+    color: var(--tinta);
+    max-width: 600px;
+    margin: 24px auto 0;
+  }
+
+  .download { text-align: center; padding: 32px 0 40px; }
+  .botoes {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .botao {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 250px;
+    padding: 16px 28px;
+    border-radius: 10px;
+    border: 2px solid var(--tinta);
+    background: #fff;
+    color: var(--tinta);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 19px;
+    transition: transform .1s ease, box-shadow .1s ease;
+  }
+  .botao small { font-weight: 400; font-size: 14px; color: var(--suave); }
+  .botao:hover, .botao:focus-visible { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(30,32,40,.15); }
+  .botao.principal { background: var(--tinta); color: #fff; }
+  .botao.principal small { color: #c9ccd6; }
+  .versao { margin-top: 18px; color: var(--suave); font-size: 15px; }
+  .novidade {
+    max-width: 600px;
+    margin: 20px auto 0;
+    padding: 14px 18px;
+    background: var(--fundo);
+    border-left: 4px solid var(--petroleo);
+    border-radius: 6px;
+    text-align: left;
+    font-size: 16px;
+  }
+  .novidade strong { color: var(--tinta); }
+  .novidade[hidden] { display: none; }
+
+  section { padding: 32px 0; border-top: 1px solid var(--linha); }
+  h2 { color: var(--tinta); font-size: 24px; margin: 0 0 16px; }
+  h3 { color: var(--tinta); font-size: 18px; margin: 24px 0 8px; }
+  ol, ul { padding-left: 24px; }
+  li { margin: 6px 0; }
+  code, .comando {
+    font-family: ui-monospace, "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+    font-size: 15px;
+  }
+  code { background: var(--fundo); padding: 1px 5px; border-radius: 4px; }
+  .comando {
+    display: block;
+    background: var(--tinta);
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 8px;
+    overflow-x: auto;
+    white-space: pre;
+    margin: 8px 0;
+  }
+  .nota { color: var(--suave); font-size: 15px; }
+
+  .abas { display: flex; gap: 8px; margin-bottom: 8px; }
+  .aba {
+    font: inherit;
+    font-weight: 600;
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: 1px solid var(--linha);
+    background: var(--fundo);
+    color: var(--texto);
+    cursor: pointer;
+  }
+  .aba[aria-selected="true"] { background: var(--tinta); color: #fff; border-color: var(--tinta); }
+  [role="tabpanel"][hidden] { display: none; }
+
+  details { margin-top: 20px; }
+  summary { cursor: pointer; color: var(--suave); font-size: 15px; }
+  details ul { font-size: 15px; }
+
+  footer { padding: 32px 0 48px; border-top: 1px solid var(--linha); text-align: center; color: var(--suave); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="faixa"></div>
+
+<div class="conteudo">
+  <header>
+    <img src="img/os4v.png" alt="OS4V · OpenScience for Vision" width="560" height="244">
+    <p class="chamada">
+      O programa que controla os equipamentos de imagem hiperespectral da
+      OpenScience, macro e microscópicos. Ele reconhece sozinho os módulos do
+      seu equipamento: câmera, iluminação e, se houver, esteira ou CNC.
+    </p>
+  </header>
+
+  <div class="download">
+    <div class="botoes">
+      <a class="botao" id="baixar-windows" data-sistema="windows"
+         href="https://github.com/openscienceengineering/OS4V-Releases/releases/latest">
+        Baixar para Windows
+        <small>Windows 10 ou 11</small>
+      </a>
+      <a class="botao" id="baixar-linux" data-sistema="linux"
+         href="https://github.com/openscienceengineering/OS4V-Releases/releases/latest">
+        Baixar para Linux
+        <small>Ubuntu 22.04 ou mais recente</small>
+      </a>
+    </div>
+    <p class="versao" id="versao">&nbsp;</p>
+    <div class="novidade" id="novidade" hidden></div>
+  </div>
+
+  <section id="instalar">
+    <h2>Como instalar</h2>
+
+    <div class="abas" role="tablist">
+      <button class="aba" role="tab" id="aba-windows" aria-controls="painel-windows" aria-selected="true">Windows</button>
+      <button class="aba" role="tab" id="aba-linux" aria-controls="painel-linux" aria-selected="false">Linux</button>
+    </div>
+
+    <div role="tabpanel" id="painel-windows" aria-labelledby="aba-windows">
+      <ol>
+        <li>Abra o arquivo que você baixou.</li>
+        <li>
+          O Windows deve mostrar uma tela azul dizendo
+          <em>"O Windows protegeu o seu PC"</em>. Isso é normal com programas
+          novos e não quer dizer que haja algo errado. Clique em
+          <strong>Mais informações</strong> e depois em
+          <strong>Executar assim mesmo</strong>.
+        </li>
+        <li>
+          Siga o assistente de instalação e aceite quando o Windows pedir
+          permissão. Se a sua câmera for ligada por USB, deixe marcada a opção
+          do driver da câmera, que já vem marcada.
+        </li>
+      </ol>
+      <p>
+        Se você já tem o OS4V instalado, <strong>não precisa desinstalar
+        antes</strong>. Basta instalar por cima. Suas imagens, calibrações e
+        gabaritos de macro continuam onde estavam.
+      </p>
+      <p class="nota">Se o antivírus bloquear o arquivo, libere-o no próprio antivírus e tente de novo.</p>
+    </div>
+
+    <div role="tabpanel" id="painel-linux" aria-labelledby="aba-linux" hidden>
+      <p>
+        No Linux o OS4V é um arquivo só, que não precisa de instalação. Mas
+        antes do primeiro uso o computador precisa de alguns ajustes, feitos
+        uma única vez. Se você não está acostumado com o Terminal, peça ajuda ao
+        responsável pela informática.
+      </p>
+
+      <h3>1. Deixe o arquivo pronto para abrir</h3>
+      <p>
+        Guarde o arquivo baixado na sua pasta pessoal (não em pendrive nem em
+        pasta compartilhada). Clique com o botão direito nele, vá em
+        <strong>Propriedades → Permissões</strong> e marque
+        <strong>Permitir executar como programa</strong>. Depois é só dar dois
+        cliques.
+      </p>
+
+      <h3>2. Dê ao seu usuário acesso ao equipamento</h3>
+      <p>
+        Sem este passo o OS4V não encontra a iluminação, a esteira nem a CNC:
+        parece que os cabos estão desligados. Abra o Terminal, cole a linha
+        abaixo, aperte Enter e digite sua senha:
+      </p>
+      <span class="comando">sudo usermod -aG dialout $USER</span>
+      <p>Depois <strong>saia da sua conta e entre de novo</strong> (ou reinicie o computador).</p>
+
+      <h3>3. Só se a sua câmera for Baumer ligada por USB</h3>
+      <p>
+        Abra o Terminal na pasta onde está o arquivo e cole as linhas abaixo.
+        Câmeras ligadas por cabo de rede não precisam deste passo.
+      </p>
+      <span class="comando" id="comando-udev">./OS4V-&lt;versão&gt;-x86_64.AppImage --appimage-extract
+sudo cp squashfs-root/usr/share/os4v/99-baumer-cameras.rules /etc/udev/rules.d/
+sudo udevadm control --reload-rules &amp;&amp; sudo udevadm trigger
+rm -rf squashfs-root</span>
+
+      <details>
+        <summary>Para a equipe de informática: requisitos e problemas comuns</summary>
+        <ul>
+          <li>Distribuições suportadas: Ubuntu 22.04 ou mais recente, Debian 12+, Fedora 36+ (compilado em Ubuntu 22.04, glibc 2.35).</li>
+          <li>Se o AppImage não abrir por falta de FUSE 2, rode com <code>--appimage-extract-and-run</code>.</li>
+          <li>Câmera GigE: libere o GVCP (UDP 3956) no firewall para a interface da câmera e aumente <code>net.core.rmem_max</code>. Sem isso a câmera aparece como "não encontrada" ou perde quadros, sem mensagem de erro.</li>
+          <li>O app precisa poder escrever na pasta onde o AppImage está, porque é lá que ele se substitui ao atualizar.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <section id="atualizacoes">
+    <h2>Atualizações</h2>
+    <p>
+      O OS4V avisa sozinho quando sai uma versão nova. Ao abrir o programa,
+      aparece um aviso ao lado do número da versão, com um botão para atualizar
+      ali mesmo. Se o computador estiver sem internet, nada aparece e o
+      programa funciona normalmente.
+    </p>
+    <ul>
+      <li>Para conferir na hora, use o link <strong>Procurar atualizações</strong>.</li>
+      <li>O botão <strong>Depois</strong> esconde o aviso daquela versão. Quando sair a próxima, você é avisado de novo.</li>
+    </ul>
+    <p>
+      Precisa voltar para uma versão anterior? Todas continuam disponíveis
+      <a href="https://github.com/openscienceengineering/OS4V-Releases/releases">nesta lista</a>.
+      Baixe a que você quer e instale por cima da atual. Seus dados não são afetados.
+    </p>
+  </section>
+
+  <section id="problemas">
+    <h2>Se algo der errado</h2>
+    <p>Fale com a OpenScience e mande junto:</p>
+    <ol>
+      <li><strong>O número da versão</strong>, que aparece na janela do OS4V, perto do nome do programa.</li>
+      <li>
+        <strong>Os arquivos de registro do programa</strong>, que anotam tudo o
+        que o OS4V fez e são o que nos permite entender o problema. Ficam na
+        pasta abaixo, com o nome <code>application.log</code> (e, se existirem,
+        <code>application.log.1</code>, <code>application.log.2</code>…). Na
+        dúvida, mande todos.
+        <ul>
+          <li>Windows: <code>C:\OS4V\</code></li>
+          <li>Linux: <code>~/.local/share/OpenScience/OS4V/</code> (a pasta <code>.local</code> fica escondida dentro da sua pasta pessoal; aperte <strong>Ctrl+H</strong> para mostrá-la)</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <footer>
+    OS4V · OpenScience for Vision · © OpenScience
+  </footer>
+</div>
+
+<script>
+(function () {
+  var LISTA = "https://github.com/openscienceengineering/OS4V-Releases/releases";
+
+  // Destaca o botão do sistema de quem está visitando e abre a aba certa.
+  var ua = (navigator.userAgent || "").toLowerCase();
+  var ehLinux = ua.indexOf("linux") !== -1 && ua.indexOf("android") === -1;
+  document.getElementById(ehLinux ? "baixar-linux" : "baixar-windows").classList.add("principal");
+  if (ehLinux) mostrarAba("linux");
+
+  // As abas de instalação.
+  ["windows", "linux"].forEach(function (s) {
+    document.getElementById("aba-" + s).addEventListener("click", function () { mostrarAba(s); });
+  });
+  function mostrarAba(s) {
+    ["windows", "linux"].forEach(function (o) {
+      document.getElementById("aba-" + o).setAttribute("aria-selected", String(o === s));
+      document.getElementById("painel-" + o).hidden = (o !== s);
+    });
+  }
+
+  // Os botões apontam para o mesmo arquivo que o aviso de atualização do app
+  // oferece: os manifestos ficam neste mesmo site. Se a leitura falhar, os
+  // botões continuam levando à página da versão mais recente.
+  function carregar(manifesto, idBotao) {
+    return fetch(manifesto, { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (m) {
+        if (m.url) document.getElementById(idBotao).href = m.url;
+        return m;
+      });
+  }
+
+  Promise.allSettled([
+    carregar("versao.json", "baixar-windows"),
+    carregar("versao-linux.json", "baixar-linux")
+  ]).then(function (res) {
+    var m = res[0].status === "fulfilled" ? res[0].value
+          : res[1].status === "fulfilled" ? res[1].value : null;
+    if (!m || !m.version) return;
+
+    var v = m.version;
+    var notas = LISTA + "/tag/v" + encodeURIComponent(v);
+    document.getElementById("versao").innerHTML =
+      "Versão " + escapar(v) + " · <a href=\"" + notas + "\">o que mudou</a>";
+
+    document.getElementById("comando-udev").textContent =
+      document.getElementById("comando-udev").textContent.replace("<versão>", v);
+
+    if (m.notes) {
+      var caixa = document.getElementById("novidade");
+      caixa.innerHTML = "<strong>Novidade desta versão:</strong> " + escapar(m.notes);
+      caixa.hidden = false;
+    }
+  });
+
+  function escapar(t) {
+    return String(t).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c];
+    });
+  }
+})();
+</script>
+</body>
+</html>
