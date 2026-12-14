@@ -1,8 +1,8 @@
 # OS4V
 
-> ### [⬇ Baixar o OS4V](https://openscienceengineering.github.io/OS4V-Releases/)
+> ### [⬇ Baixar o OS4V](https://os4v.openscience.com.br/)
 > A página de download tem os botões para Windows e Linux e o passo a passo de
-> instalação: **https://openscienceengineering.github.io/OS4V-Releases/**
+> instalação: **os4v.openscience.com.br**
 
 O **OS4V** é o programa que controla os equipamentos de imagem hiperespectral da
 OpenScience, tanto os de escala macro quanto os microscópicos. É o mesmo
