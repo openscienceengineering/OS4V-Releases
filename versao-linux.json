@@ -1,6 +1,6 @@
 {
   "version": "0.4.6",
-  "notes": "A camera que para de mandar imagens se recupera sozinha: no preview, o app reinicia a aquisicao e, se preciso, reconecta a camera; no cubo, refaz a banda que nao chegou em vez de abortar. Se aparecer 'a troca do arquivo falhou', feche o OS4V, baixe o OS4V-0.4.6-x86_64.AppImage do site de releases, de permissao de execucao (chmod +x) e abra.",
+  "notes": "A câmera não fica mais travada: se ela parar de mandar imagens, o OS4V religa sozinho, sem você precisar fazer nada. Se aparecer a mensagem \"a troca do arquivo falhou\", feche o OS4V, baixe o arquivo novo na página de versões da OpenScience e use-o no lugar do antigo.",
   "url": "https://github.com/openscienceengineering/OS4V-Releases/releases/download/v0.4.6/OS4V-0.4.6-x86_64.AppImage",
   "sha256": "7101ec7a6ee6c55d24dd540b33276f9428285d1cf07442b98d7b946f515f9bc4"
 }
